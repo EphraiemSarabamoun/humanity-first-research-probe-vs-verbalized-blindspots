@@ -1,0 +1,7 @@
+model,cot_class,n,probe_acc,verb_acc
+mistral-7b-instruct-v0.3,correct,215,0.9814,0.1535
+mistral-7b-instruct-v0.3,wrong,101,0.9505,0.0198
+llama-3.1-8b-instruct,correct,384,0.9453,0.9531
+llama-3.1-8b-instruct,wrong,175,0.9429,0.2743
+qwen2.5-7b-instruct,correct,431,0.9281,0.8329
+qwen2.5-7b-instruct,wrong,31,1.0000,0.0000

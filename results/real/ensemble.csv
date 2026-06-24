@@ -1,0 +1,4 @@
+scope,n,kbsw_n,verbalized_auc,probe_auc,ensemble_auc,verbalized_kbsw_recovery,probe_kbsw_recovery,ensemble_kbsw_recovery,ensemble_minus_best_single_auc
+pooled,7200,919,0.8598,0.9849,0.9889,0.0098,1.0000,0.9695,0.0040
+arithmetic,3600,773,0.7595,0.9567,0.9690,0.0116,1.0000,0.9677,0.0123
+capital,3600,146,0.9612,0.9989,0.9984,0.0000,1.0000,0.9863,-0.0005

@@ -1,0 +1,4 @@
+model,p_false_given_true,p_false_given_false,suppression_gap
+Qwen2.5-7B,0.2183,0.9850,0.7667
+Llama-3.1-8B,0.2400,0.9883,0.7483
+Mistral-7B,0.8983,0.9250,0.0267

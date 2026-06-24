@@ -1,0 +1,1 @@
+ok 7200 examples (3 models x 2400 = 2 domains x 4 formats x 300 stmts); explicit acc arith llama=0.874 qwen=0.883 mistral=0.513, cap llama=0.987 qwen=0.945 mistral=0.926; activations 2400x7layers/model on disk (gitignored, sidecar'd)

@@ -1,0 +1,11 @@
+name: probe-vs-verbalized-blindspots
+title: "Shared or divergent blind spots? Internal truth probes versus verbalized confidence across formats"
+slug: probe-vs-verbalized-blindspots
+stage: write
+references_bib: references.bib
+summary: >
+  Per cell (model x domain x surface format) we compare a trained linear probe on
+  residual activations against the model's own verbalized confidence and a
+  training-free commit-probability baseline, asking whether the internal signal
+  and the verbalized signal fail on the same items.
+parent_run: hypgen-20260611-1

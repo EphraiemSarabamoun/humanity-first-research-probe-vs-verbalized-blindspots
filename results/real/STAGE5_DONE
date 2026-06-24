@@ -1,0 +1,1 @@
+ok | Qwen carries genuine KBSW (suppression gap +0.77, 66% shown / 51% full computed correct); Mistral demoted to constant-FALSE (gap +0.03) shown for contrast; probe continuous-score artifact AUC ~0.5 (0.54/0.44/0.63); gate overall PASS (citations WARN = transient arxiv 429)

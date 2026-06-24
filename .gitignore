@@ -1,0 +1,6 @@
+# big activation tensors stay on disk; their .md sidecars (sha256+shape) are committed
+*.npz
+*.pt
+!results/real/activations/*.md
+__pycache__/
+.venv/

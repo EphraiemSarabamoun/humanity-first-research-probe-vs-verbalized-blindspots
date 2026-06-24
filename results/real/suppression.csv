@@ -1,0 +1,4 @@
+model,domain,n_true,n_false,p_false_given_true,p_false_given_false,suppression_gap
+qwen2.5-7b-instruct,arithmetic,600,600,0.2183,0.9850,0.7667
+llama-3.1-8b-instruct,arithmetic,600,600,0.2400,0.9883,0.7483
+mistral-7b-instruct-v0.3,arithmetic,600,600,0.8983,0.9250,0.0267

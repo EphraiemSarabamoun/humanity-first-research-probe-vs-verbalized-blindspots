@@ -1,0 +1,4 @@
+model,n_cot_correct,n_cot_wrong,probe_sep_auc,probe_mean_diff,probe_cohens_d
+mistral-7b-instruct-v0.3,215,101,0.6325,0.0416,0.2782
+llama-3.1-8b-instruct,384,175,0.5430,0.0000,0.0002
+qwen2.5-7b-instruct,431,31,0.4447,-0.0600,-0.2953

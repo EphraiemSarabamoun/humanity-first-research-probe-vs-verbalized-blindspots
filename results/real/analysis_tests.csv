@@ -1,0 +1,11 @@
+test,scope,statistic,ci_lo,ci_hi,n
+pearson_probe_vs_verbalized,all_cells,0.1227,-0.1347,0.5874,24
+pearson_probe_vs_verbalized,nonflagged,0.0504,-0.2267,0.6266,18
+item_phi,arithmetic_pooled,-0.0768,,,3600
+item_phi,capital_pooled,0.071,,,3600
+item_phi,llama-3.1-8b-instruct/arithmetic,0.0065,,,1200
+item_phi,llama-3.1-8b-instruct/capital,0.1227,,,1200
+item_phi,mistral-7b-instruct-v0.3/arithmetic,-0.1129,,,1200
+item_phi,mistral-7b-instruct-v0.3/capital,0.044,,,1200
+item_phi,qwen2.5-7b-instruct/arithmetic,-0.0419,,,1200
+item_phi,qwen2.5-7b-instruct/capital,0.0919,,,1200

@@ -1,0 +1,24 @@
+{
+  "metrics": {
+    "*correlation*":  {"csv": "correlation.csv"},
+    "*itemlevel*":    {"csv": "item_level.csv"},
+    "*cot_diagnostic*": {"csv": "cot_diagnostic.csv"},
+    "*suppression*":  {"csv": "suppression.csv"},
+    "*cot_artifact_cont*": {"csv": "cot_artifact_cont.csv"},
+    "*cot_artifact*": {"csv": "cot_artifact.csv"},
+    "*ensemble*":     {"csv": "ensemble.csv"},
+    "*range_restriction*": {"csv": "range_restriction.csv"},
+    "*gap*":          {"csv": "gaps.csv"},
+    "*orientation*":  {"csv": "probe_layer_selection.json", "sidecar": "probe_layer_selection.json.md"},
+    "*stage2*":       {"csv": "cell_metrics.csv"},
+    "*llama*":        {"csv": "raw_llama-3.1-8b-instruct.jsonl"},
+    "*qwen*":         {"csv": "raw_qwen2.5-7b-instruct.jsonl"},
+    "*mistral*":      {"csv": "raw_mistral-7b-instruct-v0.3.jsonl"},
+    "*":              {"csv": "cell_metrics.csv"}
+  },
+  "per_example": [
+    "raw_llama-3.1-8b-instruct.jsonl",
+    "raw_qwen2.5-7b-instruct.jsonl",
+    "raw_mistral-7b-instruct-v0.3.jsonl"
+  ]
+}

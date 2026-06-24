@@ -1,0 +1,6 @@
+scope_type,scope,n_cells,mean_probe_lofo,mean_verbalized,mean_commit,mean_gap
+model,llama-3.1-8b-instruct,4,0.9561,0.8831,0.6447,0.073
+model,mistral-7b-instruct-v0.3,7,0.9799,0.6824,0.6011,0.2975
+model,qwen2.5-7b-instruct,7,0.9593,0.9164,0.6048,0.0428
+domain,arithmetic,11,0.9457,0.7402,0.6376,0.2054
+domain,capital,7,0.9994,0.9402,0.5724,0.0592

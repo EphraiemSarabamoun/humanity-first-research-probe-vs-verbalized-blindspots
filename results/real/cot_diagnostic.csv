@@ -1,0 +1,5 @@
+scope_type,scope,kbsw_loose_n,loose_cot_correct,loose_cot_wrong,loose_cot_none,loose_correct_share_shown,kbsw_strict_n,strict_cot_correct,strict_cot_wrong,strict_cot_none,strict_correct_share_shown,strict_correct_share_full,strict_noworking_share_full
+model,mistral-7b-instruct-v0.3,539,182,99,258,0.6477,518,178,94,246,0.6544,0.3436,0.4749
+model,llama-3.1-8b-instruct,148,18,127,3,0.1241,136,16,119,1,0.1185,0.1176,0.0074
+model,qwen2.5-7b-instruct,131,72,31,28,0.6990,119,61,31,27,0.6630,0.5126,0.2269
+pooled,pooled,818,272,257,289,0.5142,773,255,244,274,0.5110,0.3299,0.3545
